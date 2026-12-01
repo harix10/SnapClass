@@ -1,0 +1,11 @@
+.env
+.vscode
+
+*.pyc
+
+.streamlit/
+
+__pycache__/
+venv/
+
+dist/
